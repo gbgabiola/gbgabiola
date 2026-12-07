@@ -1,16 +1,48 @@
-name: Update README
+name: Update profile activity
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 0,12 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-activity
+
 jobs:
-  build:
+  update-activity:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
 
     steps:
-      - uses: actions/checkout@v2
-      - uses: jamesgeorge007/github-activity-readme@master
+      - name: Check out default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Refresh recent activity
+        run: python -B scripts/update_activity.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit changed activity
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Recent activity is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs(profile): Refresh recent GitHub activity" \
+            -m "Update the selected public issues, pull requests, comments, and releases."
+          git push

@@ -1,0 +1,13 @@
+max_retries = 2
+retry_wait_time = 2
+max_redirects = 5
+max_concurrency = 4
+accept = ["200..=299"]
+exclude = [
+  # The counter image increments on requests; never fetch it during checks.
+  '^https://hits\.sh/[^?#]*\.svg(?:[?#].*)?$',
+  # These exact social destinations block automated clients or require sign-in.
+  '^https://(?:www\.)?linkedin\.com/in/gbgabiola/?$',
+  '^https://x\.com/gbgabiola/?$',
+  '^https://(?:www\.)?instagram\.com/gbgabiola/?$',
+]
