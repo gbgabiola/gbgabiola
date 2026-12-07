@@ -1,118 +1,126 @@
-### Hi there, I'm Genesis 👋
+# Genesis Gabiola
 
-[![Website](https://img.shields.io/website?label=bit.ly/gbgabiola&style=for-the-badge&url=https%3A%2F%2Fbit.ly%2Fgbgabiola "Visit my website")](https://bit.ly/gbgabiola)
-[![Twitter Follow](https://img.shields.io/twitter/follow/gbgabiola?style=for-the-badge&logo=x "Follow me on X")](https://x.com/intent/follow?screen_name=gbgabiola)
+Software Engineer · Full Stack Development
 
-## I'm a Software Engineer specializing in Full Stack Development!
+I'm Genesis—feel free to call me G. I build full-stack applications with a focus on user experience, business value, and the people using the software.
 
-My passion is user experience and creating real business value with a particular goal of understanding the human side of software development. In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Computers are fascinating machines, but they're mostly a reflection of the people using them... you have to study the people behind the software, too."_
+[Portfolio][website] · [LinkedIn][linkedin] · [X][twitter]
 
----
+## Current focus
 
-### 🔭 The Gist About Me
+- **Building:** High-performance tools in the React and Node.js ecosystems.
+- **Learning:** Working through core project courses and exploring DevOps.
+- **Collaborating:** Looking to contribute to open-source initiatives and React projects.
+- **Exploring:** Technologies beyond the JavaScript ecosystem.
 
-*   **Current Focus:** Working on core project courses and exploring the **DevOps** landscape.
-*   **Interests:** Building high-performance tools inside the **React.js** and **Node.js** ecosystems.
-*   **Looking to Collaborate:** Eager to join open-source initiatives and active ReactJS projects.
-*   **Future Horizons:** Branching out to discover powerful technologies outside the JavaScript ecosystem.
+## Technology
 
-### 🌱 Beyond the Code
+### Languages
 
-*   **Learning & Mentorship:** I love reading technical documentation and teaching complex tech concepts to career-shifters.
-*   **Hobbies:** When I am not typing away at a keyboard, I love to travel, play chess, and pick up musical instruments.
+![JavaScript](https://img.shields.io/badge/JavaScript-F0DB4F?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-9179E4?style=flat-square&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-4f5b93?style=flat-square&logo=php&logoColor=white)
 
----
+### Frontend
 
-### 🛠️ Languages and Tools
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-45b8d8?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=next.js&logoColor=white)
+![Gatsby](https://img.shields.io/badge/Gatsby-663399?style=flat-square&logo=gatsby&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Sass / SCSS](https://img.shields.io/badge/Sass%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Styled Components](https://img.shields.io/badge/Styled_Components-111111?style=flat-square&logo=styled-components&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJs-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 
-<p align="left">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css" />
-  <img alt="Sass" src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img alt="SCSS" src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img alt="Styled Components" src="https://img.shields.io/badge/Styled_Components-111111?style=flat-square&logo=styled-components" />
+### Backend and APIs
 
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F0DB4F?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-45b8d8?style=flat-square&logo=react&logoColor=white"  />
-  <img alt="Gatsby" src="https://img.shields.io/badge/Gatsby-663399?style=flat-square&logo=gatsby">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=next.js" />
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular" />
-  <img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux" />
-  <img alt="RxJS" src="https://img.shields.io/badge/RxJs-B7178C?style=flat-square&logo=reactivex" />
-</p>
-<p align="left">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img alt="NestJs" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs" />
-  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk" />
-  <img alt="C#" src="https://img.shields.io/badge/C%23-9179E4?style=flat-square&logo=c-sharp" />
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-4f5b93?style=flat-square&logo=php&logoColor=white" />
-</p>
-<p align="left">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-FFFFFF?style=flat-square&logo=postgresql" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-FFFFFF?style=flat-square&logo=mysql" />
-  <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-1F305F?style=flat-square&logo=mariadb" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-001E2B?style=flat-square&logo=mongodb" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-161F36?style=flat-square&logo=Redis" />
-  <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-353535?style=flat-square&logo=elasticsearch" />
-</p>
-<p align="left">
-  <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql" />
-  <img alt="Apollo GraphQL" src="https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql" />
-  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-000000?style=flat-square&logo=apachekafka" />
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-212121?style=flat-square&logo=postman" />
-  <img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-5849BE?style=flat-square&logo=insomnia" />
-  <img alt="Swagger" src="https://img.shields.io/badge/Swagger-1B1B1B?style=flat-square&logo=swagger" />
-</p>
-<p align="left">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F0EFE7?style=flat-square&logo=git" />
-  <img alt="npm" src="https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-1E1E20?style=flat-square&logo=Vite" /> 
-  <img alt="Webpack" src="https://img.shields.io/badge/Webpack-2B3A42?style=flat-square&logo=webpack" /> 
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-384D54?style=flat-square&logo=docker" />
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-FFFFFF?style=flat-square&logo=kubernetes" />
-  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Apollo GraphQL](https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql&logoColor=white)
 
----
+### Data and messaging
 
-### 📈 Stats & Recent Activity
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-1F305F?style=flat-square&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-001E2B?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-161F36?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-353535?style=flat-square&logo=elasticsearch&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-000000?style=flat-square&logo=apachekafka&logoColor=white)
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=gbgabiola&style=flat&color=2F80ED" alt="GitHub Profile Views"/>
-  <img src="https://img.shields.io/github/followers/gbgabiola?label=Followers&style=flat&color=2F80ED" alt="GitHub Followers">
-</p>
+### Development and build tools
 
-<details open>
-  <summary>:zap: Recent GitHub Activity</summary>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![npm](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-1E1E20?style=flat-square&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-2B3A42?style=flat-square&logo=webpack&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-212121?style=flat-square&logo=postman&logoColor=white)
+![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=flat-square&logo=insomnia&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-1B1B1B?style=flat-square&logo=swagger&logoColor=white)
 
-  <!--START_SECTION:activity-->
-  <!--END_SECTION:activity-->
+### Infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-384D54?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+## Beyond the code
+
+I enjoy reading technical documentation, mentoring, and teaching complex technical concepts to career-shifters. Away from the keyboard, you'll find me traveling, playing chess, or picking up a musical instrument.
+
+<details>
+<summary>My approach to software</summary>
+
+In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Computers are fascinating machines, but they're mostly a reflection of the people using them... you have to study the people behind the software, too."_
+
 </details>
 
-<details open>
-  <summary>GitHub Metrics</summary>
+## Activity and metrics
 
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gbgabiola&rank_icon=github&custom_title=gbgabiola%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=github_dark)](https://github-stats-extended.vercel.app/api?username=gbgabiola&rank_icon=github&custom_title=gbgabiola%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=github_dark)
-  
-  [![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=gbgabiola&layout=compact&theme=github_dark)](https://github-stats-extended.vercel.app/api/top-langs?username=gbgabiola&layout=compact&theme=github_dark)
-</details>
+[![Profile Views](https://hits.sh/github.com/gbgabiola.svg?label=Profile%20Views&color=5fe2d1&logo=github)](https://hits.sh/github.com/gbgabiola/)
+[![GitHub followers](https://img.shields.io/github/followers/gbgabiola?label=Followers&style=flat-square&color=5fe2d1)](https://github.com/gbgabiola?tab=followers)
 
----
+### Recent GitHub activity
 
-### 🤝 Connect with me
+A selection of public issues, pull requests, comments, and releases.
 
-[<img align="left" alt="bit.ly/gbgabiola | Website" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="gbgabiola | GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />][github]
-[<img align="left" alt="gbgabiola | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="gbgabiola | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="gbgabiola | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+<!--START_SECTION:activity-->
+1. Opened pull request [#42](https://github.com/gbgabiola/gbgabiola.github.io/pull/42) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+2. Opened pull request [#41](https://github.com/gbgabiola/gbgabiola.github.io/pull/41) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+3. Opened pull request [#40](https://github.com/gbgabiola/gbgabiola.github.io/pull/40) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+4. Opened pull request [#39](https://github.com/gbgabiola/gbgabiola.github.io/pull/39) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+5. Opened pull request [#38](https://github.com/gbgabiola/gbgabiola.github.io/pull/38) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+<!--END_SECTION:activity-->
+
+[View my GitHub activity](https://github.com/gbgabiola?tab=overview#contribution-activity)
+
+### GitHub metrics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=gbgabiola&amp;rank_icon=github&amp;custom_title=gbgabiola%27s%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=github_dark" />
+  <img alt="Genesis Gabiola's GitHub contribution statistics" src="https://github-stats-extended.vercel.app/api?username=gbgabiola&amp;rank_icon=github&amp;custom_title=gbgabiola%27s%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;disable_animations=true&amp;theme=default" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=gbgabiola&amp;layout=compact&amp;disable_animations=true&amp;theme=github_dark" />
+  <img alt="Most used languages across Genesis Gabiola's GitHub repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=gbgabiola&amp;layout=compact&amp;disable_animations=true&amp;theme=default" />
+</picture>
+
+## Connect
+
+Interested in collaborating on an open-source or React project? Let's connect.
+
+[Portfolio][website] · [LinkedIn][linkedin] · [X][twitter] · [Instagram][instagram]
 
 [website]: https://bit.ly/gbgabiola
-[twitter]: https://x.com
-[github]: https://github.com/gbgabiola
+[twitter]: https://x.com/gbgabiola
 [linkedin]: https://linkedin.com/in/gbgabiola
 [instagram]: https://instagram.com/gbgabiola
