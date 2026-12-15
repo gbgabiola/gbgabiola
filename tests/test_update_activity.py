@@ -20,12 +20,15 @@ DOCUMENT = (
 )
 
 
-def issue(number=42):
-    return {
+def issue(number=42, created_at=None):
+    event = {
         "type": "IssuesEvent",
         "repo": {"name": REPO},
         "payload": {"action": "opened", "issue": {"number": number}},
     }
+    if created_at is not None:
+        event["created_at"] = created_at
+    return event
 
 
 def response(events):
@@ -40,6 +43,10 @@ class RenderTests(unittest.TestCase):
                 "type": "PullRequestEvent", "repo": {"name": REPO},
                 "payload": {"action": "closed", "pull_request": {"number": 73, "merged": True}},
             }, "Merged pull request [#73]", "/pull/73"),
+            ({
+                "type": "PullRequestEvent", "repo": {"name": REPO},
+                "payload": {"action": "merged", "number": 15, "pull_request": {"number": 15}},
+            }, "Merged pull request [#15]", "/pull/15"),
             ({
                 "type": "IssueCommentEvent", "repo": {"name": REPO},
                 "payload": {"action": "created", "issue": {"number": 42}, "comment": {"id": 819}},
@@ -85,6 +92,7 @@ class RenderTests(unittest.TestCase):
             {**issue(), "repo": {"name": 42}},
             {**issue(), "repo": {"name": "malicious.example/x](https://example.com)"}},
             {**issue(), "payload": {"action": "deleted", "issue": {"number": 42}}},
+            {**issue(), "payload": {"action": "merged", "issue": {"number": 42}}},
         ]:
             with self.subTest(event=event):
                 self.assertIsNone(activity.render_event(event))
@@ -92,7 +100,7 @@ class RenderTests(unittest.TestCase):
 
 class FetchTests(unittest.TestCase):
     @patch.object(activity, "urlopen")
-    def test_caps_at_five_and_keeps_api_order(self, request):
+    def test_caps_at_five_and_keeps_api_order_for_ties(self, request):
         request.return_value = response([issue(n) for n in range(70, 62, -1)])
         lines = activity.fetch_activity("gbgabiola", "test-only-token")
         self.assertEqual(len(lines), 5)
@@ -101,6 +109,18 @@ class FetchTests(unittest.TestCase):
         request.assert_called_once()
         self.assertEqual(request.call_args.kwargs["timeout"], 30)
         self.assertEqual(request.call_args.args[0].get_header("Authorization"), "Bearer test-only-token")
+
+    @patch.object(activity, "urlopen")
+    def test_sorts_newest_first_across_pages(self, request):
+        request.side_effect = [
+            response([issue(1, "2026-12-14T17:56:30Z"), issue(2, "2026-12-14T22:09:40Z")]
+                     + [{"type": "PushEvent"}] * 98),
+            response([issue(3, "2026-12-15T16:21:58Z"), issue(4), issue(5, "2026-12-13T09:00:00Z")]),
+        ]
+        lines = activity.fetch_activity("gbgabiola")
+        self.assertEqual([line.split("]")[0] for line in lines],
+                         ["Opened issue [#3", "Opened issue [#2", "Opened issue [#1",
+                          "Opened issue [#5", "Opened issue [#4"])
 
     @patch.object(activity, "urlopen")
     def test_paginates_past_unsupported_events(self, request):
