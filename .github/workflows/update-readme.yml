@@ -2,7 +2,9 @@ name: Update profile activity
 
 on:
   schedule:
-    - cron: "37 1,13 * * *"
+    # GitHub runs scheduled jobs best-effort and may drop some; run often so a
+    # skipped run is caught within hours.
+    - cron: "41 */4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -45,4 +47,5 @@ jobs:
           git add README.md
           git commit -m "docs(profile): Refresh recent GitHub activity" \
             -m "Update the selected public issues, pull requests, comments, and releases."
+          git pull --rebase --autostash
           git push

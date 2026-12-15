@@ -62,7 +62,10 @@ def render_event(event):
             verb = "Commented on"
             noun = "pull request" if is_pull_request else "issue"
         else:
-            verb = {"opened": "Opened", "reopened": "Reopened", "closed": "Closed"}.get(action)
+            verbs = {"opened": "Opened", "reopened": "Reopened", "closed": "Closed"}
+            if kind == "PullRequestEvent":
+                verbs["merged"] = "Merged"  # Current events API payloads.
+            verb = verbs.get(action)
             if verb is None:
                 return None
             noun = "pull request" if kind == "PullRequestEvent" else "issue"
@@ -84,7 +87,7 @@ def render_event(event):
 
 
 def fetch_activity(username, token=None):
-    """Read at most 300 public events and select the latest five matches."""
+    """Read at most 300 public events and return the five newest matches."""
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}", username):
         raise ValueError("Invalid GitHub username")
     headers = {
@@ -94,7 +97,7 @@ def fetch_activity(username, token=None):
     }
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    lines = []
+    matches = []
     for page in range(1, 4):
         request = Request(
             f"https://api.github.com/users/{username}/events/public?per_page=100&page={page}",
@@ -107,12 +110,14 @@ def fetch_activity(username, token=None):
         for event in events:
             line = render_event(event)
             if line is not None:
-                lines.append(line)
-                if len(lines) == LIMIT:
-                    return lines
+                created = event.get("created_at")
+                matches.append((created if isinstance(created, str) else "", line))
         if len(events) < 100:
             break
-    return lines
+    # The feed is only roughly chronological; ISO 8601 UTC timestamps sort as text.
+    # The sort is stable, so ties and undated events keep the API's order.
+    matches.sort(key=lambda match: match[0], reverse=True)
+    return [line for _, line in matches[:LIMIT]]
 
 
 def replace_activity(content, lines):
