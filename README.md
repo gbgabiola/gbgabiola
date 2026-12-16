@@ -93,11 +93,11 @@ In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Compute
 A selection of public issues, pull requests, comments, and releases.
 
 <!--START_SECTION:activity-->
-1. Merged pull request [#20](https://github.com/gbgabiola/em-carpentry/pull/20) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
-2. Opened pull request [#20](https://github.com/gbgabiola/em-carpentry/pull/20) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
-3. Merged pull request [#19](https://github.com/gbgabiola/em-carpentry/pull/19) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
-4. Opened pull request [#19](https://github.com/gbgabiola/em-carpentry/pull/19) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
-5. Merged pull request [#17](https://github.com/gbgabiola/em-carpentry/pull/17) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+1. Merged pull request [#22](https://github.com/gbgabiola/em-carpentry/pull/22) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+2. Opened pull request [#22](https://github.com/gbgabiola/em-carpentry/pull/22) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+3. Merged pull request [#21](https://github.com/gbgabiola/em-carpentry/pull/21) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+4. Opened pull request [#21](https://github.com/gbgabiola/em-carpentry/pull/21) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+5. Merged pull request [#20](https://github.com/gbgabiola/em-carpentry/pull/20) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
 <!--END_SECTION:activity-->
 
 [View my recent pull requests](https://github.com/search?q=author%3Agbgabiola&type=pullrequests&s=created&o=desc)
