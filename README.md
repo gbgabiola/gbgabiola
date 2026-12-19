@@ -93,11 +93,11 @@ In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Compute
 A selection of public issues, pull requests, comments, and releases.
 
 <!--START_SECTION:activity-->
-1. Opened pull request [#56](https://github.com/gbgabiola/gbgabiola.github.io/pull/56) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
-2. Opened pull request [#53](https://github.com/gbgabiola/caffeinawa/pull/53) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-3. Opened pull request [#52](https://github.com/gbgabiola/caffeinawa/pull/52) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-4. Opened pull request [#51](https://github.com/gbgabiola/caffeinawa/pull/51) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-5. Opened pull request [#50](https://github.com/gbgabiola/caffeinawa/pull/50) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
+1. Merged pull request [#54](https://github.com/gbgabiola/caffeinawa/pull/54) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
+2. Merged pull request [#58](https://github.com/gbgabiola/gbgabiola.github.io/pull/58) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+3. Opened pull request [#54](https://github.com/gbgabiola/caffeinawa/pull/54) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
+4. Closed issue [#38](https://github.com/gbgabiola/em-carpentry/issues/38) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+5. Merged pull request [#42](https://github.com/gbgabiola/em-carpentry/pull/42) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
 <!--END_SECTION:activity-->
 
 [View my recent pull requests](https://github.com/search?q=author%3Agbgabiola&type=pullrequests&s=created&o=desc)
