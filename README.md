@@ -93,11 +93,11 @@ In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Compute
 A selection of public issues, pull requests, comments, and releases.
 
 <!--START_SECTION:activity-->
-1. Merged pull request [#54](https://github.com/gbgabiola/caffeinawa/pull/54) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-2. Merged pull request [#58](https://github.com/gbgabiola/gbgabiola.github.io/pull/58) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
-3. Opened pull request [#54](https://github.com/gbgabiola/caffeinawa/pull/54) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-4. Closed issue [#38](https://github.com/gbgabiola/em-carpentry/issues/38) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
-5. Merged pull request [#42](https://github.com/gbgabiola/em-carpentry/pull/42) in [gbgabiola/em-carpentry](https://github.com/gbgabiola/em-carpentry).
+1. Commented on pull request [#23](https://github.com/gbgabiola/dotfiles/pull/23#issuecomment-7884634769) in [gbgabiola/dotfiles](https://github.com/gbgabiola/dotfiles).
+2. Closed pull request [#23](https://github.com/gbgabiola/dotfiles/pull/23) in [gbgabiola/dotfiles](https://github.com/gbgabiola/dotfiles).
+3. Merged pull request [#24](https://github.com/gbgabiola/dotfiles/pull/24) in [gbgabiola/dotfiles](https://github.com/gbgabiola/dotfiles).
+4. Opened pull request [#24](https://github.com/gbgabiola/dotfiles/pull/24) in [gbgabiola/dotfiles](https://github.com/gbgabiola/dotfiles).
+5. Merged pull request [#22](https://github.com/gbgabiola/dotfiles/pull/22) in [gbgabiola/dotfiles](https://github.com/gbgabiola/dotfiles).
 <!--END_SECTION:activity-->
 
 [View my recent pull requests](https://github.com/search?q=author%3Agbgabiola&type=pullrequests&s=created&o=desc)
