@@ -93,11 +93,11 @@ In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Compute
 A selection of public issues, pull requests, comments, and releases.
 
 <!--START_SECTION:activity-->
-1. Merged pull request [#89](https://github.com/gbgabiola/caffeinawa/pull/89) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-2. Opened pull request [#89](https://github.com/gbgabiola/caffeinawa/pull/89) in [gbgabiola/caffeinawa](https://github.com/gbgabiola/caffeinawa).
-3. Merged pull request [#67](https://github.com/gbgabiola/gbgabiola.github.io/pull/67) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
-4. Opened pull request [#67](https://github.com/gbgabiola/gbgabiola.github.io/pull/67) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
-5. Merged pull request [#66](https://github.com/gbgabiola/gbgabiola.github.io/pull/66) in [gbgabiola/gbgabiola.github.io](https://github.com/gbgabiola/gbgabiola.github.io).
+1. Merged pull request [#3](https://github.com/ggabiola/ggabiola.github.io/pull/3) in [ggabiola/ggabiola.github.io](https://github.com/ggabiola/ggabiola.github.io).
+2. Opened pull request [#3](https://github.com/ggabiola/ggabiola.github.io/pull/3) in [ggabiola/ggabiola.github.io](https://github.com/ggabiola/ggabiola.github.io).
+3. Merged pull request [#2](https://github.com/ggabiola/ggabiola.github.io/pull/2) in [ggabiola/ggabiola.github.io](https://github.com/ggabiola/ggabiola.github.io).
+4. Opened pull request [#2](https://github.com/ggabiola/ggabiola.github.io/pull/2) in [ggabiola/ggabiola.github.io](https://github.com/ggabiola/ggabiola.github.io).
+5. Merged pull request [#1](https://github.com/ggabiola/ggabiola.github.io/pull/1) in [ggabiola/ggabiola.github.io](https://github.com/ggabiola/ggabiola.github.io).
 <!--END_SECTION:activity-->
 
 [View my recent pull requests](https://github.com/search?q=author%3Agbgabiola&type=pullrequests&s=created&o=desc)
