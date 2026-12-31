@@ -93,11 +93,11 @@ In the words of [Jeff Atwood](https://blog.codinghorror.com/about-me), _"Compute
 A selection of public issues, pull requests, comments, and releases.
 
 <!--START_SECTION:activity-->
-1. Opened pull request [#10271](https://github.com/actualbudget/actual/pull/10271) in [actualbudget/actual](https://github.com/actualbudget/actual).
-2. Opened pull request [#18](https://github.com/brunnojob/freebadges-contribution-/pull/18) in [brunnojob/freebadges-contribution-](https://github.com/brunnojob/freebadges-contribution-).
-3. Opened pull request [#279](https://github.com/4xmen/Get-Github-Achievements/pull/279) in [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements).
-4. Opened pull request [#278](https://github.com/4xmen/Get-Github-Achievements/pull/278) in [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements).
-5. Opened issue [#524](https://github.com/Prakash4844/Get-Pair-Extraordinaire/issues/524) in [Prakash4844/Get-Pair-Extraordinaire](https://github.com/Prakash4844/Get-Pair-Extraordinaire).
+1. Merged pull request [#278](https://github.com/4xmen/Get-Github-Achievements/pull/278) in [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements).
+2. Merged pull request [#279](https://github.com/4xmen/Get-Github-Achievements/pull/279) in [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements).
+3. Opened pull request [#10271](https://github.com/actualbudget/actual/pull/10271) in [actualbudget/actual](https://github.com/actualbudget/actual).
+4. Opened pull request [#18](https://github.com/brunnojob/freebadges-contribution-/pull/18) in [brunnojob/freebadges-contribution-](https://github.com/brunnojob/freebadges-contribution-).
+5. Opened pull request [#279](https://github.com/4xmen/Get-Github-Achievements/pull/279) in [4xmen/Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements).
 <!--END_SECTION:activity-->
 
 [View my recent pull requests](https://github.com/search?q=author%3Agbgabiola&type=pullrequests&s=created&o=desc)
